@@ -1,0 +1,7 @@
+{
+  "name": "Nexus AI Landing Page",
+  "description": "A high-conversion, modern landing page featuring an integrated Gemini AI Brand Consultant to engage visitors and provide personalized business insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
